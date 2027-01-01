@@ -1,2 +1,2 @@
 #!/usr/bin/env bash
-echo "Hello from the webterm-test branch!"
+echo "Hello from the webterm-test branch! test 2"
